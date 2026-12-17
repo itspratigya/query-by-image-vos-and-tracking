@@ -1,6 +1,8 @@
 # Model checkpoints
 *.pt
 *.pth
+*.ckpt
+*.bin
 checkpoints/
 
 # DAVIS dataset
@@ -14,6 +16,8 @@ cache/
 *.npz
 *.pkl
 *.zip
+*.tar
+*.tar.gz
 
 # Cloned dependency
 /sam2/
@@ -27,6 +31,14 @@ venv/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Temporary files
+tmp/
+temp/
+*.log
+
+# Colab/runtime artifacts
+/content/
 
 # Secrets
 .env

@@ -10,17 +10,17 @@ SAM 2 normally needs a user to prompt the target on a specific frame. This proje
  
 ```mermaid
 flowchart TD
-    Q[Query image (one target object)] --> QE[DINOv2 embedding]
-    V[Video frames (DAVIS 2017)] --> S[Frame sampling (Sample every 5th frame)]
-    S --> C[SAM 2.1 candidate masks generation]
-    C --> CE[DINOv2 embeddings, cached per video]
-    QE --> M[Cosine similarity and ranking]
+    Q["Query image (one target object)"] --> QE["DINOv2 embedding"]
+    V["Video frames (DAVIS 2017)"] --> S["Frame sampling (Sample every 5th frame)"]
+    S --> C["SAM 2.1 candidate masks generation"]
+    C --> CE["DINOv2 embeddings, cached per video"]
+    QE --> M["Cosine similarity and ranking"]
     CE --> M
     M --> D{Score and margin pass?}
-    D -- No --> A[Abstain]
-    D -- Yes --> P[Seed: frame index + box]
-    P --> T[SAM 2.1 tracking, forward and backward]
-    T --> O[Object masks for the whole video]
+    D -- No --> A["Abstain"]
+    D -- Yes --> P["Seed: frame index + box"]
+    P --> T["SAM 2.1 tracking, forward and backward"]
+    T --> O["Object masks for the whole video"]
 ```
  
 1. **Index:** sample frames, generate candidate masks, and cache their embeddings. This runs once per video and is reused for every query.

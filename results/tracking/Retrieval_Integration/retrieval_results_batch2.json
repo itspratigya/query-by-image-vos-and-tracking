@@ -1,0 +1,594 @@
+[
+  {
+    "video": "flamingo",
+    "obj_id": 1,
+    "query_id": "flamingo__1__f17",
+    "frame_idx": 0,
+    "bbox": [
+      341,
+      120,
+      686,
+      397
+    ],
+    "similarity": 0.947,
+    "margin": 0.038,
+    "margin_raw": 0.023
+  },
+  {
+    "video": "hike",
+    "obj_id": 1,
+    "query_id": "hike__1__f56",
+    "frame_idx": 70,
+    "bbox": [
+      415,
+      133,
+      542,
+      408
+    ],
+    "similarity": 0.954,
+    "margin": 0.727,
+    "margin_raw": 0.013
+  },
+  {
+    "video": "hockey",
+    "obj_id": 1,
+    "query_id": "hockey__1__f38",
+    "frame_idx": 20,
+    "bbox": [
+      364,
+      28,
+      493,
+      349
+    ],
+    "similarity": 0.891,
+    "margin": 0.478,
+    "margin_raw": 0.007
+  },
+  {
+    "video": "hockey",
+    "obj_id": 2,
+    "query_id": "hockey__2__f51",
+    "frame_idx": 70,
+    "bbox": [
+      0,
+      169,
+      854,
+      219
+    ],
+    "similarity": 0.537,
+    "margin": 0.078,
+    "margin_raw": 0.003
+  },
+  {
+    "video": "horsejump-low",
+    "obj_id": 1,
+    "query_id": "horsejump-low__1__f34",
+    "frame_idx": 50,
+    "bbox": [
+      356,
+      161,
+      614,
+      351
+    ],
+    "similarity": 0.904,
+    "margin": 0.544,
+    "margin_raw": 0.034
+  },
+  {
+    "video": "horsejump-low",
+    "obj_id": 2,
+    "query_id": "horsejump-low__2__f33",
+    "frame_idx": 50,
+    "bbox": [
+      477,
+      114,
+      539,
+      255
+    ],
+    "similarity": 0.909,
+    "margin": 0.553,
+    "margin_raw": 0.013
+  },
+  {
+    "video": "kid-football",
+    "obj_id": 1,
+    "query_id": "kid-football__1__f12",
+    "frame_idx": 25,
+    "bbox": [
+      143,
+      36,
+      677,
+      480
+    ],
+    "similarity": 0.812,
+    "margin": 0.284,
+    "margin_raw": 0.084
+  },
+  {
+    "video": "kid-football",
+    "obj_id": 2,
+    "query_id": "kid-football__2__f53",
+    "frame_idx": 25,
+    "bbox": [
+      131,
+      210,
+      277,
+      358
+    ],
+    "similarity": 0.854,
+    "margin": 0.646,
+    "margin_raw": 0.017
+  },
+  null,
+  {
+    "video": "kite-walk",
+    "obj_id": 2,
+    "query_id": "kite-walk__2__f72",
+    "frame_idx": 5,
+    "bbox": [
+      463,
+      102,
+      555,
+      381
+    ],
+    "similarity": 0.857,
+    "margin": 0.509,
+    "margin_raw": 0.018
+  },
+  {
+    "video": "kite-walk",
+    "obj_id": 3,
+    "query_id": "kite-walk__3__f60",
+    "frame_idx": 5,
+    "bbox": [
+      414,
+      239,
+      609,
+      293
+    ],
+    "similarity": 0.718,
+    "margin": 0.467,
+    "margin_raw": 0.031
+  },
+  {
+    "video": "koala",
+    "obj_id": 1,
+    "query_id": "koala__1__f89",
+    "frame_idx": 65,
+    "bbox": [
+      480,
+      110,
+      625,
+      325
+    ],
+    "similarity": 0.758,
+    "margin": 0.198,
+    "margin_raw": 0.007
+  },
+  {
+    "video": "lady-running",
+    "obj_id": 1,
+    "query_id": "lady-running__1__f36",
+    "frame_idx": 55,
+    "bbox": [
+      388,
+      68,
+      532,
+      467
+    ],
+    "similarity": 0.929,
+    "margin": 0.329,
+    "margin_raw": 0.031
+  },
+  {
+    "video": "lady-running",
+    "obj_id": 2,
+    "query_id": "lady-running__2__f10",
+    "frame_idx": 25,
+    "bbox": [
+      776,
+      0,
+      854,
+      37
+    ],
+    "similarity": 0.539,
+    "margin": 0.01,
+    "margin_raw": 0.01
+  },
+  {
+    "video": "lindy-hop",
+    "obj_id": 1,
+    "query_id": "lindy-hop__1__f55",
+    "frame_idx": 40,
+    "bbox": [
+      444,
+      67,
+      641,
+      480
+    ],
+    "similarity": 0.914,
+    "margin": 0.279,
+    "margin_raw": 0.019
+  },
+  {
+    "video": "lindy-hop",
+    "obj_id": 2,
+    "query_id": "lindy-hop__2__f42",
+    "frame_idx": 65,
+    "bbox": [
+      413,
+      74,
+      536,
+      369
+    ],
+    "similarity": 0.83,
+    "margin": 0.12,
+    "margin_raw": 0.015
+  },
+  null,
+  null,
+  {
+    "video": "lindy-hop",
+    "obj_id": 5,
+    "query_id": "lindy-hop__5__f42",
+    "frame_idx": 0,
+    "bbox": [
+      636,
+      76,
+      723,
+      287
+    ],
+    "similarity": 0.841,
+    "margin": 0.121,
+    "margin_raw": 0.017
+  },
+  {
+    "video": "lindy-hop",
+    "obj_id": 6,
+    "query_id": "lindy-hop__6__f58",
+    "frame_idx": 45,
+    "bbox": [
+      514,
+      203,
+      677,
+      269
+    ],
+    "similarity": 0.521,
+    "margin": 0.139,
+    "margin_raw": 0.013
+  },
+  {
+    "video": "lindy-hop",
+    "obj_id": 7,
+    "query_id": "lindy-hop__7__f57",
+    "frame_idx": 10,
+    "bbox": [
+      138,
+      79,
+      281,
+      339
+    ],
+    "similarity": 0.863,
+    "margin": 0.107,
+    "margin_raw": 0.006
+  },
+  {
+    "video": "lindy-hop",
+    "obj_id": 8,
+    "query_id": "lindy-hop__8__f37",
+    "frame_idx": 65,
+    "bbox": [
+      43,
+      79,
+      83,
+      231
+    ],
+    "similarity": 0.627,
+    "margin": 0.023,
+    "margin_raw": 0.023
+  },
+  {
+    "video": "longboard",
+    "obj_id": 1,
+    "query_id": "longboard__1__f34",
+    "frame_idx": 0,
+    "bbox": [
+      361,
+      23,
+      492,
+      179
+    ],
+    "similarity": 0.869,
+    "margin": 0.641,
+    "margin_raw": 0.037
+  },
+  {
+    "video": "longboard",
+    "obj_id": 2,
+    "query_id": "longboard__2__f38",
+    "frame_idx": 10,
+    "bbox": [
+      424,
+      127,
+      443,
+      178
+    ],
+    "similarity": 0.602,
+    "margin": 0.138,
+    "margin_raw": 0.066
+  },
+  {
+    "video": "longboard",
+    "obj_id": 3,
+    "query_id": "longboard__3__f30",
+    "frame_idx": 15,
+    "bbox": [
+      302,
+      364,
+      420,
+      473
+    ],
+    "similarity": 0.505,
+    "margin": 0.054,
+    "margin_raw": 0.002
+  },
+  {
+    "video": "longboard",
+    "obj_id": 4,
+    "query_id": "longboard__4__f19",
+    "frame_idx": 5,
+    "bbox": [
+      246,
+      0,
+      464,
+      480
+    ],
+    "similarity": 0.607,
+    "margin": 0.222,
+    "margin_raw": 0.052
+  },
+  {
+    "video": "longboard",
+    "obj_id": 5,
+    "query_id": "longboard__5__f32",
+    "frame_idx": 0,
+    "bbox": [
+      281,
+      45,
+      315,
+      130
+    ],
+    "similarity": 0.625,
+    "margin": 0.38,
+    "margin_raw": 0.035
+  },
+  {
+    "video": "lucia",
+    "obj_id": 1,
+    "query_id": "lucia__1__f56",
+    "frame_idx": 5,
+    "bbox": [
+      255,
+      91,
+      426,
+      430
+    ],
+    "similarity": 0.856,
+    "margin": 0.711,
+    "margin_raw": 0.01
+  },
+  {
+    "video": "mallard-fly",
+    "obj_id": 1,
+    "query_id": "mallard-fly__1__f29",
+    "frame_idx": 10,
+    "bbox": [
+      267,
+      245,
+      423,
+      374
+    ],
+    "similarity": 0.883,
+    "margin": 0.683,
+    "margin_raw": 0.073
+  },
+  {
+    "video": "mallard-water",
+    "obj_id": 1,
+    "query_id": "mallard-water__1__f18",
+    "frame_idx": 35,
+    "bbox": [
+      267,
+      128,
+      493,
+      287
+    ],
+    "similarity": 0.959,
+    "margin": 0.774,
+    "margin_raw": 0.0
+  },
+  {
+    "video": "miami-surf",
+    "obj_id": 1,
+    "query_id": "miami-surf__1__f16",
+    "frame_idx": 30,
+    "bbox": [
+      670,
+      288,
+      733,
+      330
+    ],
+    "similarity": 0.595,
+    "margin": 0.188,
+    "margin_raw": 0.021
+  },
+  {
+    "video": "miami-surf",
+    "obj_id": 2,
+    "query_id": "miami-surf__2__f25",
+    "frame_idx": 50,
+    "bbox": [
+      424,
+      244,
+      490,
+      313
+    ],
+    "similarity": 0.631,
+    "margin": 0.076,
+    "margin_raw": 0.026
+  },
+  {
+    "video": "miami-surf",
+    "obj_id": 3,
+    "query_id": "miami-surf__3__f29",
+    "frame_idx": 5,
+    "bbox": [
+      364,
+      196,
+      408,
+      241
+    ],
+    "similarity": 0.578,
+    "margin": 0.06,
+    "margin_raw": 0.029
+  },
+  null,
+  {
+    "video": "motocross-bumps",
+    "obj_id": 1,
+    "query_id": "motocross-bumps__1__f56",
+    "frame_idx": 35,
+    "bbox": [
+      141,
+      94,
+      345,
+      323
+    ],
+    "similarity": 0.678,
+    "margin": 0.442,
+    "margin_raw": 0.066
+  },
+  {
+    "video": "motocross-bumps",
+    "obj_id": 2,
+    "query_id": "motocross-bumps__2__f22",
+    "frame_idx": 5,
+    "bbox": [
+      261,
+      158,
+      337,
+      288
+    ],
+    "similarity": 0.627,
+    "margin": 0.521,
+    "margin_raw": 0.135
+  },
+  {
+    "video": "motorbike",
+    "obj_id": 1,
+    "query_id": "motorbike__1__f29",
+    "frame_idx": 10,
+    "bbox": [
+      196,
+      163,
+      337,
+      292
+    ],
+    "similarity": 0.673,
+    "margin": 0.523,
+    "margin_raw": 0.022
+  },
+  null,
+  {
+    "video": "motorbike",
+    "obj_id": 3,
+    "query_id": "motorbike__3__f34",
+    "frame_idx": 20,
+    "bbox": [
+      269,
+      145,
+      311,
+      268
+    ],
+    "similarity": 0.659,
+    "margin": 0.201,
+    "margin_raw": 0.201
+  },
+  null,
+  {
+    "video": "night-race",
+    "obj_id": 2,
+    "query_id": "night-race__2__f16",
+    "frame_idx": 0,
+    "bbox": [
+      262,
+      202,
+      370,
+      264
+    ],
+    "similarity": 0.904,
+    "margin": 0.204,
+    "margin_raw": 0.159
+  },
+  {
+    "video": "paragliding",
+    "obj_id": 1,
+    "query_id": "paragliding__1__f23",
+    "frame_idx": 40,
+    "bbox": [
+      478,
+      313,
+      516,
+      357
+    ],
+    "similarity": 0.736,
+    "margin": 0.392,
+    "margin_raw": 0.002
+  },
+  {
+    "video": "paragliding",
+    "obj_id": 2,
+    "query_id": "paragliding__2__f39",
+    "frame_idx": 65,
+    "bbox": [
+      262,
+      130,
+      342,
+      388
+    ],
+    "similarity": 0.944,
+    "margin": 0.184,
+    "margin_raw": 0.002
+  },
+  {
+    "video": "planes-water",
+    "obj_id": 1,
+    "query_id": "planes-water__1__f36",
+    "frame_idx": 15,
+    "bbox": [
+      0,
+      61,
+      854,
+      342
+    ],
+    "similarity": 0.97,
+    "margin": 0.477,
+    "margin_raw": 0.007
+  },
+  null,
+  {
+    "video": "rallye",
+    "obj_id": 1,
+    "query_id": "rallye__1__f19",
+    "frame_idx": 35,
+    "bbox": [
+      235,
+      202,
+      374,
+      286
+    ],
+    "similarity": 0.806,
+    "margin": 0.549,
+    "margin_raw": 0.146
+  }
+]

@@ -1,0 +1,114 @@
+====================      train   ==================================
+batch 1 ---------------------------
+bear
+bmx-bumps
+boat
+boxing-fisheye
+breakdance-flare
+bus
+car-turn
+cat-girl
+classic-car
+color-run
+
+batch 2------------------------------------
+crossing
+dance-jump
+dancing
+disc-jockey
+dog-agility
+dog-gooses
+dogs-scale
+drift-turn
+drone
+elephant
+
+batch 3------------------------------------
+flamingo
+hike
+hockey
+horsejump-low
+kid-football
+kite-walk
+koala
+lady-running
+lindy-hop
+longboard
+lucia
+mallard-fly
+mallard-water
+miami-surf
+motocross-bumps
+motorbike
+night-race
+paragliding
+planes-water
+rallye
+
+batch 4 ----------------------------------------
+rhino
+rollerblade
+schoolgirls
+scooter-board
+scooter-gray
+sheep
+skate-park
+snowboard
+soccerball
+stroller
+
+batch 5 -----------------------------------------
+stunt
+surf
+swing
+tennis
+tractor-sand
+train
+tuk-tuk
+upside-down
+varanus-cage
+walking
+
+
+
+====================        val   =======================================
+batch 1--------------------
+bike-packing
+blackswan
+bmx-trees
+
+batch 2--------------------
+breakdance
+camel
+car-roundabout
+
+batch 3------------------------------------
+car-shadow
+cows
+dance-twirl
+dog
+dogs-jump
+drift-chicane
+drift-straight
+goat
+gold-fish
+horsejump-high
+
+batch 4 ----------------------------------------
+kite-surf
+lab-coat
+libby
+loading
+mbike-trick
+motocross-jump
+paragliding-launch
+parkour
+pigs
+scooter-black
+
+
+batch 5 -----------------
+india
+judo
+shooting
+soapbox

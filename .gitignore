@@ -1,0 +1,41 @@
+# Model checkpoints
+*.pt
+*.pth
+checkpoints/
+
+# DAVIS dataset
+/data/
+DAVIS/
+DAVIS-*/
+
+# Cached candidates, embeddings and Drive backups
+cache/
+*.npy
+*.npz
+*.pkl
+*.zip
+
+# Cloned dependency
+/sam2/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+kaggle.json
+credentials.json
+token.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
